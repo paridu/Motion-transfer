@@ -1,0 +1,5 @@
+{
+  "name": "SCAIL Web - Motion Transfer",
+  "description": "Generate studio-quality character animations using AI. Upload a character reference and a motion video to bring your static images to life using Google Veo technology.",
+  "requestFramePermissions": []
+}
